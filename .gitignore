@@ -1,0 +1,15 @@
+runs/
+data/
+checkpoints/
+*.keras
+*.h5
+*.npy
+*.npz
+*.data-*
+*.index
+.env*
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
