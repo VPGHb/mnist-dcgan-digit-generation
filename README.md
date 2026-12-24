@@ -4,7 +4,9 @@ I wanted to see when random noise would start to look like handwriting. I kept t
 
 ![Baseline digits from the same inputs at epochs 10, 50 and 100](figures/baseline_10_50_100.png)
 
-[Watch the original training GIF](figures/baseline_progress.gif) · [Experiment notes](CASE_STUDY.md) · [Epoch 50 results](results/comparison_at_50.csv)
+![The same 16 noise vectors gradually turn into handwritten digits over 100 training epochs](figures/baseline_progress.gif)
+
+[Open the GIF](figures/baseline_progress.gif) · [Experiment notes](CASE_STUDY.md) · [Epoch 50 results](results/comparison_at_50.csv)
 
 ## Data and tools
 
