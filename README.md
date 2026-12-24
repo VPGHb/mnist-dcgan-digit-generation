@@ -63,9 +63,7 @@ I compared one run per setup and only 16 fixed samples in each grid. I changed s
 3. Enter an integer seed when prompted. Use the same value to resume. I kept the original seed private because it was a personal identifier. A different seed changes the generated samples.
 4. Run the cells in order. The baseline milestones continue the same run. ReLU and custom create independent models. The last two cells compare all three and export the GIF. Keep each run’s full directory to resume later.
 
-## References and code origins
-
-I adapted Kiran Balagani’s supplied `myfirstgan.py` example for the experiment comparisons. I used AI assistance with the training workflow, checkpointing and documentation.
+## References
 
 - [Goodfellow et al., Generative Adversarial Nets](https://arxiv.org/abs/1406.2661)
 - [Radford et al., Unsupervised Representation Learning with Deep Convolutional Generative Adversarial Networks](https://arxiv.org/abs/1511.06434)
